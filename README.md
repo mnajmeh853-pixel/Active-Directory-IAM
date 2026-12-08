@@ -1,10 +1,10 @@
 # Active Directory & Identity Lifecycle Management
 
-###Project Overview
+##Project Overview
 
 Built and configured a Windows Server 2025 environment in VirtualBox to practice Active Directory administration and identity lifecycle management.
 
-###Technologies Used
+##Technologies Used
 
 - Windows Server 2025
 - Active Directory Domain Services (AD DS)
@@ -13,7 +13,7 @@ Built and configured a Windows Server 2025 environment in VirtualBox to practice
 - PowerShell
 - Oracle VirtualBox
 
-###Tasks Completed
+##Tasks Completed
 
 1. Installed and configured Active Directory Domain Services.
 2. Promoted the server to a Domain Controller.
